@@ -1,0 +1,350 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800;900&display=swap')
+
+$arancione: #e58f00
+$grigio: #1d1d23
+
+
+body, html
+  margin: 0
+  padding: 0
+  font-family: 'Bitter'
+  font-weight: 700
+  color: white
+  background-color: $grigio
+
+
+/* ===========================
+   HEADER + NAVIGATION
+   ========================== */
+header
+  background-image: url('../img/header-background.jpg')
+  height: 100vh
+  background-repeat: no-repeat
+  background-size: cover
+  background-position: center
+
+  nav
+    display: grid
+    grid-template-columns: 1fr 1fr 1fr
+    align-items: center
+    text-transform: uppercase
+    letter-spacing: 1px
+    padding: 2vw
+
+    ul
+      display: flex
+      justify-content: space-around
+      font-size: 1vw
+
+    li
+      list-style: none
+
+    .middle
+      margin: 0 auto
+
+      img
+        width: 5vw
+
+  .hero
+    display: grid
+    grid-template-columns: 1fr 1fr
+    align-items: center
+    height: 80vh
+
+    img
+      margin: 0 auto
+      width: 40vw
+
+    h1
+      color: $arancione
+      font-size: 4vw
+      margin: 0
+
+    p
+      font-size: 1.5vw
+      width: 40vw
+      margin: 10px 0
+
+    a
+      background-color: $arancione
+      padding: 20px 35px
+      margin-top: 20px
+      display: inline-block
+      color: #28282d
+      text-decoration: none
+      font-size: 1.5vw
+      border-radius: 5px
+
+
+/* ===========================
+   MAIN SECTIONS
+   ========================== */
+.main
+  .sezione
+    /* ABOUT SECTION */
+    &-uno
+      display: grid
+      grid-template-columns: 1fr 1fr
+      align-items: center
+      padding: 5vw 0
+
+      .contenuto
+        width: 40vw
+
+      h3
+        font-size: 2.2vw
+
+      p
+        font-size: 2vw
+
+      img
+        margin: 0 auto
+        width: 40vw
+
+
+    /* QUALITY SECTION */
+    &-due
+      background-image: url('../img/Shape.svg')
+      background-size: cover
+      background-repeat: no-repeat
+      display: grid
+      grid-template-columns: 1fr 1fr
+      align-items: center
+
+      .contenuto
+        padding-left: 7vw
+        align-self: end
+
+        h3
+          font-size: 2.2vw
+
+        p
+          font-size: 2vw
+
+      &-img-uno
+        width: 25vw
+        justify-self: right
+
+      &-img-due
+        justify-self: left
+        width: 36vw
+        margin-top: 23vw
+
+      &-img-tre
+        justify-self: right
+        width: 58vw
+        padding-bottom: 20px
+
+
+    /* GALLERY */
+    &-tre
+      padding: 4vw 10vw
+
+      h3
+        text-align: center
+        font-size: 2.2vw
+
+      .gallery
+        display: grid
+        grid-template-columns: 1fr 1fr 1fr
+        justify-items: center
+        grid-row-gap: 1.5vw
+
+        img
+          width: 25vw
+
+
+    /* WHY CHOOSE US */
+    &-quattro
+      background-image: url('../img/background-sezione-quattro.png')
+      background-size: cover
+      background-repeat: no-repeat
+      background-position: center
+      height: 100vh
+      position: relative
+
+      .contenuto
+        position: absolute
+        top: 50%
+        left: 50%
+        transform: translate(-50%, -50%)
+        background-color: $grigio
+        padding: 50px
+        text-align: center
+        border: solid $arancione 10px
+        width: 30vw
+
+        h3
+          font-size: 2.2vw
+
+        p
+          font-size: 2vw
+
+
+    /* MENU SECTION */
+    &-cinque
+      h3
+        font-size: 2.2vw
+        text-align: center
+
+      .contenuto
+        display: grid
+        grid-template-columns: 1fr 1fr 1fr
+        margin: 7vw
+        column-gap: 2vw
+
+        h4
+          color: $arancione
+          font-size: 1.8vw
+          margin-bottom: 0
+
+        .descrizione
+          font-size: 1vw
+          min-height: 7vw
+
+        .price
+          color: $arancione
+          font-size: 1.4vw
+
+      img
+        width: 100%
+
+
+    /* FINAL SECTION */
+    &-sei
+      display: grid
+      grid-template-columns: 2fr 3fr
+      background-image: url('../img/Rectangle.svg')
+      background-size: contain
+      background-repeat: no-repeat
+      background-position: center
+      align-items: center
+
+      .contenuto
+        padding: 5vw
+
+      p
+        font-size: 2vw
+
+      h3
+        font-size: 2.2vw
+
+      img
+        width: 100%
+
+
+/* ===========================
+   FOOTER
+   ========================== */
+footer
+  display: grid
+  justify-items: center
+
+  img
+    width: 20vw
+
+  ul
+    display: flex
+    width: 50vw
+    justify-content: space-around
+    list-style: none
+    padding: 0
+    text-transform: uppercase
+    color: #e7e6e6
+    font-size: 1vw
+
+  .social
+    display: flex
+    justify-content: space-around
+    width: 15vw
+
+
+/* ===========================
+   MOBILE RESPONSIVE
+   ========================== */
+@media (max-width: 768px)
+  nav ul
+    font-size: 3vw
+
+  header nav
+    grid-template-columns: 1fr
+    text-align: center
+
+  header .hero
+    grid-template-columns: 1fr
+    text-align: center
+
+    img
+      width: 80vw
+
+    h1
+      font-size: 8vw
+
+    p
+      font-size: 4vw
+      width: 80vw
+
+    a
+      font-size: 4vw
+      padding: 15px 25px
+
+
+  .main .sezione-uno
+    grid-template-columns: 1fr
+    text-align: center
+
+    img
+      width: 80vw
+
+    .contenuto
+      width: 80vw
+
+    p
+      font-size: 3.5vw
+
+
+  .main .sezione-due
+    grid-template-columns: 1fr
+    text-align: center
+
+    img
+      width: 80vw
+
+
+  .main .sezione-tre .gallery
+    grid-template-columns: 1fr 1fr
+
+    img
+      width: 45vw
+
+
+  .main .sezione-cinque .contenuto
+    grid-template-columns: 1fr
+    text-align: center
+
+    h4
+      font-size: 4vw
+
+    .price
+      font-size: 3.5vw
+
+
+  .main .sezione-sei
+    grid-template-columns: 1fr
+
+    img
+      width: 90vw
+
+    p
+      font-size: 4vw
+
+
+  footer ul
+    width: 90vw
+    font-size: 3vw
+
+  footer img
+    width: 40vw
+
+  footer .social
+    width: 40vw
